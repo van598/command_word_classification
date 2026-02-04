@@ -1,0 +1,17 @@
+# virtual environment
+venv/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# datasets & audio
+dataset/
+*.wav
+
+# models
+*.keras
+*.h5
+
+# notebooks
+.ipynb_checkpoints/
